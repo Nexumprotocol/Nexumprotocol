@@ -8,6 +8,8 @@
 
 `LVL ██████████████████████████ 100/100 — MAXED OUT ✦`
 
+**🎬 [ENTER THE CINEMA-GRADE LANDING PAGE →](https://nexumprotocol.github.io/Nexumprotocol/)**
+
 </div>
 
 ---
