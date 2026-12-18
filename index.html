@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>NEXUM PROTOCOL // MAX LEVEL</title>
+<meta name="description" content="Nexum Protocol — decentralized by nature, MAX LEVEL by choice. The greatest profile landing page of all time." />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700;900&family=Rajdhani:wght@400;600;700&family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+<!-- ══════════ CINEMA INTRO BARS ══════════ -->
+<div class="letterbox letterbox--top"></div>
+<div class="letterbox letterbox--bottom"></div>
+
+<!-- ══════════ FILM TEXTURE OVERLAYS ══════════ -->
+<div class="grain" aria-hidden="true"></div>
+<div class="scanlines" aria-hidden="true"></div>
+<div class="vignette" aria-hidden="true"></div>
+<div class="cursor-glow" id="cursorGlow" aria-hidden="true"></div>
+
+<!-- ══════════ SCROLL XP BAR ══════════ -->
+<div class="scroll-xp" aria-hidden="true"><div class="scroll-xp__fill" id="scrollFill"></div></div>
+
+<!-- ══════════ FIXED HUD ══════════ -->
+<header class="hud">
+  <div class="hud__left">
+    <span class="hud__logo">⚡ NEXUM</span>
+    <span class="hud__status"><i class="dot"></i>ONLINE</span>
+  </div>
+  <nav class="hud__nav">
+    <a href="#sheet">SHEET</a>
+    <a href="#skills">SKILLS</a>
+    <a href="#quests">QUESTS</a>
+    <a href="#stats">STATS</a>
+    <a href="#achievements">LOOT</a>
+  </nav>
+  <div class="hud__right">
+    <span class="hud__lvl">LVL <b>100</b></span>
+    <span class="hud__max">MAX</span>
+  </div>
+</header>
+
+<!-- ══════════ HERO ══════════ -->
+<section class="hero" id="top">
+  <canvas id="starfield" class="hero__stars"></canvas>
+  <div class="hero__bg" id="heroBg"></div>
+  <div class="hero__beams" aria-hidden="true"></div>
+
+  <div class="hero__content">
+    <p class="hero__eyebrow reveal">// PLAYER PROFILE LOADED — CLASS: WEB3 ARCHITECT //</p>
+    <h1 class="hero__title" aria-label="NEXUM PROTOCOL">
+      <span class="glitch" data-text="NEXUM">NEXUM</span>
+      <span class="glitch glitch--gold" data-text="PROTOCOL">PROTOCOL</span>
+    </h1>
+    <p class="hero__tag">MAX LEVEL · MAX DECENTRALIZATION · MAX NEXUM</p>
+
+    <div class="xp reveal">
+      <div class="xp__meta">
+        <span>XP PROGRESS</span>
+        <span class="xp__num" id="xpNum">0 / 100</span>
+      </div>
+      <div class="xp__track"><div class="xp__fill" id="xpFill"></div></div>
+      <div class="xp__label">⚡ LEVEL 100 — MAXED OUT ⚡</div>
+    </div>
+
+    <div class="hero__cta reveal">
+      <a class="btn btn--primary" href="#quests">▶ ENTER THE RAID</a>
+      <a class="btn btn--ghost" href="https://github.com/Nexumprotocol" target="_blank" rel="noopener">GITHUB PROFILE ↗</a>
+    </div>
+  </div>
+
+  <a class="hero__scroll" href="#sheet" aria-label="Scroll down">
+    <span>SCROLL</span><i></i>
+  </a>
+</section>
+
+<!-- ══════════ CHARACTER SHEET ══════════ -->
+<section class="section" id="sheet">
+  <div class="section__head reveal">
+    <span class="section__num">01</span>
+    <h2>CHARACTER SHEET</h2>
+    <span class="section__line"></span>
+  </div>
+
+  <div class="sheet">
+    <div class="sheet__card reveal">
+      <div class="sheet__frame">
+        <img src="assets/hero.jpg" alt="Nexum temple" />
+        <div class="sheet__ring"></div>
+      </div>
+      <div class="sheet__id">
+        <h3>NEXUM PROTOCOL</h3>
+        <p class="sheet__title">TITLE: BLOCK ARCHITECT</p>
+        <p class="sheet__title">GUILD: NEXUM · ALIGNMENT: DECENTRALIZED</p>
+        <p class="sheet__title">STATUS: <b class="green">ONLINE — FARMING BLOCKS DAILY</b></p>
+      </div>
+      <blockquote>“Building the future of decentralized protocols — one block, one contract, one quest at a time.”</blockquote>
+    </div>
+
+    <div class="sheet__stats reveal">
+      <div class="stat" data-val="100">
+        <div class="stat__meta"><span>🗡️ SMART CONTRACTS</span><span class="stat__val">MAX</span></div>
+        <div class="stat__track"><div class="stat__fill"></div></div>
+      </div>
+      <div class="stat" data-val="100">
+        <div class="stat__meta"><span>🛡️ SECURITY / AUDITING</span><span class="stat__val">MAX</span></div>
+        <div class="stat__track"><div class="stat__fill"></div></div>
+      </div>
+      <div class="stat" data-val="100">
+        <div class="stat__meta"><span>⚙️ PROTOCOL DESIGN</span><span class="stat__val">MAX</span></div>
+        <div class="stat__track"><div class="stat__fill"></div></div>
+      </div>
+      <div class="stat" data-val="100">
+        <div class="stat__meta"><span>🧠 BLOCKCHAIN LOGIC</span><span class="stat__val">MAX</span></div>
+        <div class="stat__track"><div class="stat__fill"></div></div>
+      </div>
+      <div class="stat" data-val="100">
+        <div class="stat__meta"><span>🎨 FRONTEND / UI</span><span class="stat__val">MAX</span></div>
+        <div class="stat__track"><div class="stat__fill"></div></div>
+      </div>
+      <div class="stat" data-val="100">
+        <div class="stat__meta"><span>☕ COFFEE RESERVES</span><span class="stat__val">MAX</span></div>
+        <div class="stat__track"><div class="stat__fill"></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════ CINEMATIC QUOTE BREAK ══════════ -->
+<section class="quote-break">
+  <div class="quote-break__bg" id="quoteBg"></div>
+  <p class="quote-break__text reveal">“WE DON'T FOLLOW THE CHAIN.<br/><em>WE BUILD IT.</em>”</p>
+  <span class="quote-break__cue reveal">— TRANSMISSION 0x01 —</span>
+</section>
+
+<!-- ══════════ SKILL TREE ══════════ -->
+<section class="section" id="skills">
+  <div class="section__head reveal">
+    <span class="section__num">02</span>
+    <h2>SKILL TREE — ALL UNLOCKED</h2>
+    <span class="section__line"></span>
+  </div>
+
+  <div class="hexgrid">
+    <div class="hex reveal"><div class="hex__in"><b>SOL</b><span>Solidity</span></div></div>
+    <div class="hex reveal"><div class="hex__in"><b>ETH</b><span>Ethereum</span></div></div>
+    <div class="hex reveal"><div class="hex__in"><b>RS</b><span>Rust</span></div></div>
+    <div class="hex reveal"><div class="hex__in"><b>TS</b><span>TypeScript</span></div></div>
+    <div class="hex reveal"><div class="hex__in"><b>JS</b><span>JavaScript</span></div></div>
+    <div class="hex reveal"><div class="hex__in"><b>NODE</b><span>Node.js</span></div></div>
+    <div class="hex reveal"><div class="hex__in"><b>PY</b><span>Python</span></div></div>
+    <div class="hex reveal"><div class="hex__in"><b>W3</b><span>Web3</span></div></div>
+    <div class="hex reveal"><div class="hex__in"><b>DeFi</b><span>DeFi</span></div></div>
+    <div class="hex reveal"><div class="hex__in"><b>IPFS</b><span>IPFS</span></div></div>
+  </div>
+</section>
+
+<!-- ══════════ QUEST LOG ══════════ -->
+<section class="section" id="quests">
+  <div class="section__head reveal">
+    <span class="section__num">03</span>
+    <h2>QUEST LOG</h2>
+    <span class="section__line"></span>
+  </div>
+
+  <div class="quests">
+    <article class="quest quest--done reveal">
+      <span class="quest__badge">✅</span>
+      <div><h3>DEFEAT THE BUG HYDRA</h3><p>Squashed 999 contract bugs in one strike.</p></div>
+      <span class="quest__xp">+9999 XP</span>
+    </article>
+    <article class="quest quest--done reveal">
+      <span class="quest__badge">✅</span>
+      <div><h3>RAID THE MEMPOOL</h3><p>Front-run nothing. Ship everything.</p></div>
+      <span class="quest__xp">+7777 XP</span>
+    </article>
+    <article class="quest quest--done reveal">
+      <span class="quest__badge">✅</span>
+      <div><h3>SLAY THE RUG DRAGON</h3><p>Protected the treasury with pure audits.</p></div>
+      <span class="quest__xp">+8888 XP</span>
+    </article>
+    <article class="quest quest--done reveal">
+      <span class="quest__badge">✅</span>
+      <div><h3>ALCHEMY OF GAS</h3><p>Optimized tx costs to the last gwei.</p></div>
+      <span class="quest__xp">+6666 XP</span>
+    </article>
+    <article class="quest quest--active reveal">
+      <span class="quest__badge">⚔️</span>
+      <div><h3>CONQUER MAINNET <em>[ACTIVE]</em></h3><p>Deploying the protocol worldwide.</p></div>
+      <span class="quest__xp">+10000 XP</span>
+    </article>
+    <article class="quest reveal">
+      <span class="quest__badge">👑</span>
+      <div><h3>ASCEND TO DAO LEGEND</h3><p>Community-governed. Forever.</p></div>
+      <span class="quest__xp">+??? XP</span>
+    </article>
+  </div>
+</section>
+
+<!-- ══════════ LIVE STATS ══════════ -->
+<section class="section" id="stats">
+  <div class="section__head reveal">
+    <span class="section__num">04</span>
+    <h2>RAID STATS — LIVE FEED</h2>
+    <span class="section__line"></span>
+  </div>
+
+  <div class="counters">
+    <div class="counter reveal"><b id="cRepos">—</b><span>REPOS FORGED</span></div>
+    <div class="counter reveal"><b id="cStars">—</b><span>STARS EARNED</span></div>
+    <div class="counter reveal"><b id="cFollowers">—</b><span>GUILD MEMBERS</span></div>
+    <div class="counter reveal"><b id="cFollows">—</b><span>ALLIANCES MADE</span></div>
+  </div>
+  <p class="counters__src reveal" id="statsSrc">// SYNCHRONIZING WITH CHAIN…</p>
+
+  <div class="cards reveal">
+    <img src="https://github-readme-stats.vercel.app/api?username=Nexumprotocol&show_icons=true&theme=transparent&hide_border=true&title_color=00f0ff&icon_color=00f0ff&text_color=cde3ff" alt="GitHub stats" />
+    <img src="https://github-readme-streak-stats.herokuapp.com/?user=Nexumprotocol&theme=transparent&hide_border=true" alt="GitHub streak" />
+    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Nexumprotocol&layout=compact&theme=transparent&hide_border=true&title_color=39ff14&text_color=cde3ff" alt="Top languages" />
+  </div>
+</section>
+
+<!-- ══════════ ACHIEVEMENTS ══════════ -->
+<section class="section" id="achievements">
+  <div class="section__head reveal">
+    <span class="section__num">05</span>
+    <h2>ACHIEVEMENTS UNLOCKED</h2>
+    <span class="section__line"></span>
+  </div>
+
+  <div class="loot">
+    <span class="loot__chip reveal">🛡️ IMMUNE TO RUGS</span>
+    <span class="loot__chip reveal">⚡ GAS WHISPERER</span>
+    <span class="loot__chip reveal">🔥 100-DAY STREAK</span>
+    <span class="loot__chip reveal">🧩 SMART CONTRACT SMITH</span>
+    <span class="loot__chip reveal">🌐 DECENTRALIZED</span>
+    <span class="loot__chip reveal">💎 DIAMOND HANDS</span>
+    <span class="loot__chip reveal">👑 MAX LEVEL</span>
+    <span class="loot__chip reveal">🎬 CINEMA GRADE</span>
+  </div>
+</section>
+
+<!-- ══════════ FINALE ══════════ -->
+<footer class="finale">
+  <div class="finale__marquee" aria-hidden="true">
+    <div class="finale__track">
+      <span>MAX LEVEL · MAX DECENTRALIZATION · MAX NEXUM ·&nbsp;</span>
+      <span>MAX LEVEL · MAX DECENTRALIZATION · MAX NEXUM ·&nbsp;</span>
+    </div>
+  </div>
+  <h2 class="finale__title reveal">MAX LEVEL <em>ACHIEVED</em></h2>
+  <p class="finale__sub reveal">&gt; _Awaiting next quest… ping me to team up._ 🎯</p>
+  <div class="finale__links reveal">
+    <a class="btn btn--primary" href="https://github.com/Nexumprotocol" target="_blank" rel="noopener">GITHUB ↗</a>
+    <a class="btn btn--ghost" href="#top">▲ BACK TO TOP</a>
+  </div>
+  <img class="finale__views" src="https://komarev.com/ghpvc/?username=Nexumprotocol&color=brightgreen" alt="Profile views" />
+  <p class="finale__copy">© 2026 NEXUM PROTOCOL — FORGED AT THE HIGHEST POSSIBLE LEVEL</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

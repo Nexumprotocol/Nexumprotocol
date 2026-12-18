@@ -22,6 +22,8 @@
 ![Status](https://img.shields.io/badge/Status-Researching-3fb950?style=flat-square&labelColor=0d1117)
 ![Profile Views](https://komarev.com/ghpvc/?username=nexumprotocol&label=Profile%20views&color=8957e5&style=flat-square)
 
+🎬 **[ENTER THE CINEMA-GRADE LANDING PAGE →](https://nexumprotocol.github.io/Nexumprotocol/)**
+
 </div>
 
 ---
